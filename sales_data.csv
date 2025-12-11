@@ -1,0 +1,13 @@
+date,product,category,quantity,price,region
+2024-01-05,Phone,Electronics,2,15000,South
+2024-01-08,Laptop,Electronics,1,55000,North
+2024-01-15,Headphones,Accessories,3,2000,West
+2024-02-02,Phone,Electronics,1,15000,North
+2024-02-12,Charger,Accessories,4,500,South
+2024-02-18,Laptop,Electronics,1,55000,East
+2024-03-05,Phone,Electronics,3,15000,West
+2024-03-11,Charger,Accessories,2,500,East
+2024-03-18,Headphones,Accessories,1,2000,North
+2024-04-03,Laptop,Electronics,1,55000,South
+2024-04-10,Phone,Electronics,2,15000,East
+2024-04-19,Charger,Accessories,5,500,West
